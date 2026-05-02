@@ -1,0 +1,93 @@
+Final Project: Computing for Good
+Client-Side Web Design & Development
+
+Project Vision & Course Outcomes
+
+The "Computing for Good" project is your final capstone and a community improvement piece. You will design and develop a multi-page web application that addresses a perceived societal need (local or global). Your mission is to influence society in a positive manner through purposeful design, interactive technology, and total inclusivity.
+
+This project serves as a comprehensive assessment of the core course outcomes. By the end of this project, you will have successfully demonstrated your ability to:
+
+Create web pages using industry-standard markup, styling, and scripting languages (HTML5, SCSS, TypeScript).
+Implement computer science principles by manipulating the DOM as a hierarchical tree data structure.
+Apply foundational software design patterns (Separation of Concerns, Module, and Observer) for scalability.
+Utilize industry-standard development workflows and tools to ensure code quality.
+Implement client-side security considerations and error-handling.
+Evaluate and document specific design and implementation choices.
+
+Phase 1: Research & Planning
+
+Document in a 1-page proposal – be clear and concise – to establish the foundation of your project:
+
+The Problem: Brainstorm a current societal need. Why is this important?
+The Solution: How will your project address this or influence users positively?
+Target Audience: Define the users and their specific needs or barriers.
+Visual Blueprint: Create Wireframes or High-Fidelity Mockups (Figma, XD, or hand-drawn) showing the layout for desktop and mobile before development begins.
+Hierarchy: What is the hyperlink interconnection plan between pages.
+
+Phase 2: Technical Development
+
+Your website must be a professional-grade multi-page site implementing concepts from the course:
+
+Structural Layer (HTML5)
+
+Use Semantic HTML5 tags for an accessible, logical document outline.
+Implement a functional Contact, Feedback, or Resource Form.
+ADA Compliance is expected.
+Asset Optimization: All images must be appropriately sized and compressed for the web.
+
+Presentation Layer (SCSS/SASS)
+
+Use SCSS for streamlined styling, demonstrating the use of variables, nesting, and mixins.
+Implement Responsive Design Patterns for a seamless experience across Mobile, Tablet, and Desktop.
+
+Behavior Layer (TypeScript & Architecture)
+
+Develop interactivity using TypeScript (transpiled to JavaScript for the final build).
+Build upon foundational logic (variables, flow control, and decision structures) to architect client-side interactions.
+Demonstrate mastery of core concepts: variables, strict typing, functions, loops, and logic.
+Implement event handling, page load protection, and limit excessive function calls (e.g., too many button clicks).
+Include the pre-processor/transpiler JSON settings file(s).
+Security & Error Handling:
+Implement client-side form validation.
+Sanitize user inputs to prevent vulnerabilities (avoid raw innerHTML injections).
+Use try/catch blocks to handle runtime errors gracefully.
+
+Phase 3: Accessibility & Professionalism
+
+ADA Compliance:
+Include alt text and other accessibility features as discussed in class.
+Implement ARIA-compliant elements and ensure high color contrast.
+Evaluation: Run an accessibility audit (WAVE, Axe, or Lighthouse) and provide a screenshot of the results.
+Bells and Whistles: Any interactive elements or animations must be purposeful and support your cause.
+
+Phase 4: Technical Reflection & Documentation
+
+As part of your final report, you must evaluate and document your specific design and implementation choices. Address the following:
+
+Design Pattern Analysis
+
+Explain how you applied foundational software design patterns to architect a maintainable client-side system:
+
+Observer Pattern: How do your event listeners function as observers of user behavior?
+Module Pattern: How did you modularize your TypeScript code (e.g., using ES6 imports/exports or logical grouping) to keep it scalable and maintainable?
+Separation of Concerns: Detail how you kept your logic (TS), presentation (SCSS), and structure (HTML) independent.
+
+Architectural Visualization
+
+DOM as a Data Structure: Provide a visual DOM Tree Diagram of your main page, demonstrating your understanding of the Document Object Model as a hierarchical tree data structure (from <html> down to the functional leaf nodes).
+
+Workflow & Design Reflection
+
+Development Workflow: Briefly describe the industry-standard tools and workflows you used (e.g., your SCSS to CSS compilation process, TypeScript transpilation, and code editor tools).
+Inclusion: How did you design specifically for users with different abilities?
+
+Submission Requirements
+
+Your final submission must reflect an industry-standard handoff. Submit a compressed folder containing:
+
+Live URL: Link to the hosted project (if applicable/required).
+Source Code: All .html, .scss, and .ts files, alongside the final compiled .js and .css files.
+Project Report: Including your Wireframes, the Accessibility Evaluation Screenshot, and the Technical Reflection.
+Note about permission to use or not in future courses as illustration of work.
+README.md: A brief project overview, an asset log (attributions for external images/icons), and instructions on how to compile your specific TS/SCSS files.
+AI Disclosure form: Be sure to include a thoughtful AI disclosure, including if you decided NOT to use AI.

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="main-header">
+            <button id="menu-dropdown">
+                <img src="src/images/Dropdown.png" alt="Menu dropdown">
+            </button>
+            <h1>Retro Library</h1>
+            <button id="search-dropdown">
+                <img src="src/images/Search.png" alt="Search dropdown">
+            </button>
+        </div>
+        <!-- Filters -->
+        <div class="search-line"></div>
+        <nav class="search-options">    
+            <fieldset>
+                <legend>Console:</legend>
+                <select id="console-filters">
+                    <option value="all">All</option>
+                    <option value="nes">NES</option>
+                    <option value="snes">SNES</option>
+                    <option value="nintendo-64">Nintendo 64</option>
+                    <option value="sega-genesis">Sega Genesis</option>
+                    <option value="game-boy">Game Boy</option>
+                    <option value="playstation">PlayStation</option>
+                </select>
+            </fieldset>
+            <fieldset>
+                <legend>Genre:</legend>
+                <select id="genre-filters">Action, Shooter, RPG, Puzzle, Casual, Racing
+                    <option value="all">All</option>
+                    <option value="action">Action</option>
+                    <option value="shooter">Shooter</option>
+                    <option value="rpg">RPG</option>
+                    <option value="puzzle">Puzzle</option>
+                    <option value="casual">Casual</option>
+                    <option value="racing">Racing</option>
+                </select>
+            </fieldset>
+            <form class="searchbar">
+                <input id="game-search" type="text" placeholder="Search games..." aria-label="Search">
+                <button id="search-button" type="submit">Search</button>
+            </form>
+        </nav>
+    </header>
+    <div class="menu-line"></div>
+    <aside class="menu-options">
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Games</a></li>
+        </ul>
+    </aside>
+    <main>
+        <h2 id="result-count">Results: </h2>
+        <!-- List of books to be filled out by JavaScript -->
+        <div class="games">
+        </div>
+    </main>
+    <script src="src/gameList.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+$bg: #26262D;
+$secondary: #363640;
+$card: #363640;
+$light-gradient: #95E11B;
+$dark-gradient: #6CC335;
+
+@mixin btn {
+    color: black;
+    border-style: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+@mixin gradient {
+    background: linear-gradient(to right, $light-gradient, $dark-gradient);;
+}
+
+* {
+    font-family: monospace;
+    margin: 0;
+}
+
+body {
+    background-color: $bg;
+}
+
+main {
+    color: white;
+    background-color: $bg;
+}
+
+button {
+    cursor: pointer;
+}
+
+.main-header button {
+    display: inline-block; // important for transform
+    transition: transform 0.05s;
+    transform-origin: center;
+
+    &:hover {
+        transform: scale(1.3);
+    }
+
+    border: none;
+    background: none;
+    padding: 0;
+    height: 60px;
+    width: 60px;
+}
+
+.main-header {
+    display: grid;
+    grid-template-columns: 60px auto 60px;
+    padding: 20px 0;
+    margin: 0 80px;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.main-header button img {
+    
+    width: 40px;
+    height: 40px;
+    display: block;
+    margin: auto auto;
+}
+
+.main-header h1 {
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: center;
+}
+
+.site-header {
+    @include gradient();
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#result-count {
+    padding-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.search-line {
+    display: none;
+    border: none;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    height: 1px;
+    width: 80%;
+    background-color: rgba($color: #000000, $alpha: 0.2);
+}
+
+.search-options {
+    color: black;
+    display: none;
+    padding: 10px 80px;
+    align-items: center;
+
+    select {
+        width: 120px;
+        color: white;
+        background-color: $bg;
+        border: none;
+    }
+
+    option {
+        background-color: $bg;
+        color: white;
+        border: none;
+        border-radius: 5px;
+    }
+
+    .searchbar {
+        margin-left: auto;
+
+    }
+
+    .searchbar input {
+        @include btn;
+        border-style: none;
+        color: white;
+        background-color: $bg;
+    }
+
+    .searchbar input:focus {
+        outline: none;
+        box-shadow: none;
+    }
+
+    button {        
+        background-color: white;
+        @include btn();
+        font-weight: bolder;
+    }
+
+    label {
+        margin-right: 10px;
+    }
+
+    fieldset {
+        border: 0;
+        margin: 0;
+        margin-right: 20px;
+        padding: 0;
+        min-width: 0;
+    }
+
+    legend {
+        font-weight: bold;
+        font-size: 1.1rem;
+        padding: 0;
+        margin: 0;
+    }
+}
+
+.menu-line {
+    padding: 0;
+    margin: 0;
+    display: none;
+    border: none;
+    background-attachment: fixed;
+    position: fixed;
+    height: 1px;
+    width: 290px;
+    z-index: 1010;
+    overflow-y: auto;
+    background-color: rgba($color: #000000, $alpha: 1);
+}
+
+.menu-options {
+    display: none;
+    @include gradient();
+    background-attachment: fixed;
+    position: fixed;
+    top: 100px;
+    left: 0;
+
+    width: 250px;
+    height: calc(100% - 100px);
+
+    z-index: 1000;
+    overflow-y: auto;
+    padding: 20px;
+
+
+    ul {
+        list-style-type: none;
+        padding: 10px;
+        margin: 0;
+        li {
+            margin-bottom: 15px;
+            a {
+                display: inline-block; // important for transform
+                color: #000000;
+                text-decoration: none;
+                font-size: 1.5rem;
+                transition: transform 0.05s;
+                transform-origin: left center;
+
+                &:hover {
+                    transform: scale(1.3);
+                }
+            }
+        }
+    }
+}
+
+.cover-art {
+    height: 100px;
+    width: 100px;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 0 80px;
+    padding-bottom: 20px;
+}
+
+#game-info {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+
+    .cover-art {
+        width: clamp(200px, 40vw, 400px);
+        height: auto;
+    }
+}
+
+#back-button {
+    display: block;
+    width: fit-content;
+    text-decoration: none;
+    @include btn();
+    @include gradient();
+    font-weight: bolder;
+    margin: 20px 0 0 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#game-details{
+    padding: 10px;
+    background-color: $card;
+    border-radius: 12px;
+    min-width: 0;
+
+    div {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    h2 {
+        text-align: center;
+        max-width: 100%;
+        margin-bottom: 20px;
+        font-size: 1.7rem;
+    }
+
+    p {
+        font-size: 1.2rem;
+    }
+
+    button {
+        width: 100px;
+        margin-top: auto;
+        font-weight: 800;       
+        border-radius: 30px;
+    }
+}
+
+#sale-info {
+    margin: 0 20px 20px 20px;
+    padding: 20px;
+    background-color: $card;
+    border-radius: 12px;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+
+.summary {
+    margin: 10px;
+}
+
+@media (max-width: 768px) {
+  .main-header {
+        grid-template-columns: 60px auto 60px;
+        margin: 0 20px;
+        font-size: medium;
+    }
+
+    .main-header button {
+        height: 60px;
+        width: 60px;
+    }  
+
+    .games {
+        grid-template-columns: 1fr;
+        margin: 0 20px;
+    }
+
+    #game-info {
+        .cover-art {
+            display: block;
+            margin: 0 auto;
+        }
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+.game {
+    height: 100px;
+    padding: 20px;
+    background-color: $card;
+    border-radius: 5px;
+    display: grid;
+    grid-template-columns: 100px auto;
+    gap: 20px;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+
+    div {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    h2 {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100%;
+    }
+
+    button {
+        width: 100px;
+        margin-top: auto;
+        font-weight: 800;       
+        border-radius: 30px;
+    }
+}
+
+
+
+.view-button {
+    @include btn;
+    @include gradient();
+    display: inline-block; // important for transform
+    transition: transform 0.05s;
+    transform-origin: left bottom;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}
+

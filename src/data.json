@@ -1,0 +1,235 @@
+{
+  "games": [
+    {
+      "title": "Super Mario Bros.",
+      "picture": "images/smb1.jpg",
+      "genre": "Action",
+      "console": ["NES"],
+      "developer": "Nintendo",
+      "year": 1985,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Mario journeys through the Mushroom Kingdom to rescue Princess Peach from Bowser."
+    },
+    {
+      "title": "The Legend of Zelda",
+      "picture": "images/zelda1.jpg",
+      "genre": "RPG",
+      "console": ["NES"],
+      "developer": "Nintendo",
+      "year": 1986,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Link explores Hyrule to collect the Triforce pieces and defeat Ganon."
+    },
+    {
+      "title": "Metroid",
+      "picture": "images/metroid.jpg",
+      "genre": "Action",
+      "console": ["NES"],
+      "developer": "Nintendo",
+      "year": 1986,
+      "price": [20],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Samus Aran battles space pirates on the planet Zebes."
+    },
+    {
+      "title": "Mega Man 2",
+      "picture": "images/megaman2.jpg",
+      "genre": "Action",
+      "console": ["NES"],
+      "developer": "Capcom",
+      "year": 1988,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Mega Man defeats Dr. Wily’s Robot Masters using their own powers."
+    },
+    {
+      "title": "Tetris",
+      "picture": "images/tetris.jpg",
+      "genre": "Puzzle",
+      "console": ["Game Boy", "NES"],
+      "developer": "Alexey Pajitnov",
+      "year": 1984,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Players arrange falling blocks to clear lines and score points."
+    },
+    {
+      "title": "Contra",
+      "picture": "images/contra.jpg",
+      "genre": "Shooter",
+      "console": ["NES"],
+      "developer": "Konami",
+      "year": 1987,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Run-and-gun action against alien forces with cooperative gameplay."
+    },
+    {
+      "title": "Final Fantasy",
+      "picture": "images/finalfantasy.jpg",
+      "genre": "RPG",
+      "console": ["NES"],
+      "developer": "Square",
+      "year": 1987,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Four Warriors of Light set out to restore balance to the world."
+    },
+    {
+      "title": "Duck Hunt",
+      "picture": "images/duckhunt.jpg",
+      "genre": "Shooter",
+      "console": ["NES"],
+      "developer": "Nintendo",
+      "year": 1984,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Players shoot ducks using the NES Zapper light gun."
+    },
+    {
+      "title": "Sonic the Hedgehog",
+      "picture": "images/sonic1.jpg",
+      "genre": "Action",
+      "console": ["Sega Genesis"],
+      "developer": "Sega",
+      "year": 1991,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Sonic speeds through levels to stop Dr. Robotnik."
+    },
+    {
+      "title": "Street Fighter II",
+      "picture": "images/sf2.jpg",
+      "genre": "Action",
+      "console": ["SNES"],
+      "developer": "Capcom",
+      "year": 1991,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Iconic fighting game featuring a roster of global fighters."
+    },
+    {
+      "title": "Super Mario Kart",
+      "picture": "images/smk.jpg",
+      "genre": "Racing",
+      "console": ["SNES"],
+      "developer": "Nintendo",
+      "year": 1992,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Kart racing with Mario characters using power-ups."
+    },
+    {
+      "title": "Chrono Trigger",
+      "picture": "images/chrono.jpg",
+      "genre": "RPG",
+      "console": ["SNES"],
+      "developer": "Square",
+      "year": 1995,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Time-traveling RPG with multiple endings."
+    },
+    {
+      "title": "Donkey Kong Country",
+      "picture": "images/dkc.jpg",
+      "genre": "Action",
+      "console": ["SNES"],
+      "developer": "Rare",
+      "year": 1994,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Platforming adventure to recover stolen bananas."
+    },
+    {
+      "title": "EarthBound",
+      "picture": "images/earthbound.jpg",
+      "genre": "RPG",
+      "console": ["SNES"],
+      "developer": "HAL Laboratory",
+      "year": 1994,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "A quirky RPG following Ness and friends saving the world."
+    },
+    {
+      "title": "Crash Bandicoot",
+      "picture": "images/crash.jpg",
+      "genre": "Action",
+      "console": ["PlayStation"],
+      "developer": "Naughty Dog",
+      "year": 1996,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Crash battles Dr. Neo Cortex in a 3D platforming adventure."
+    },
+    {
+      "title": "Resident Evil",
+      "picture": "images/re1.jpg",
+      "genre": "Action",
+      "console": ["PlayStation"],
+      "developer": "Capcom",
+      "year": 1996,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Survival horror game set in a mansion filled with zombies."
+    },
+    {
+      "title": "Gran Turismo",
+      "picture": "images/gt.jpg",
+      "genre": "Racing",
+      "console": ["PlayStation"],
+      "developer": "Polyphony Digital",
+      "year": 1997,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Realistic racing simulator with a large selection of cars."
+    },
+    {
+      "title": "GoldenEye 007",
+      "picture": "images/goldeneye.jpg",
+      "genre": "Shooter",
+      "console": ["Nintendo 64"],
+      "developer": "Rare",
+      "year": 1997,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "James Bond-themed FPS known for its multiplayer mode."
+    },
+    {
+      "title": "Pokémon Red/Blue",
+      "picture": "images/pokemonrb.jpg",
+      "genre": "RPG",
+      "console": ["Game Boy"],
+      "developer": "Game Freak",
+      "year": 1996,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Capture and train Pokémon to become the champion."
+    },
+    {
+      "title": "Mario Party",
+      "picture": "images/marioparty.jpg",
+      "genre": "Casual",
+      "console": ["Nintendo 64"],
+      "developer": "Hudson Soft",
+      "year": 1998,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "Party game featuring board gameplay and mini-games."
+    },
+    {
+      "title": "F-Zero",
+      "picture": "images/fzero.jpg",
+      "genre": "Racing",
+      "console": ["SNES"],
+      "developer": "Nintendo",
+      "year": 1990,
+      "price": [20, 30],
+      "stores": ["Fake Store, Other Store"],
+      "description": "High-speed futuristic racing with hovercraft vehicles."
+    }
+  ]
+}
